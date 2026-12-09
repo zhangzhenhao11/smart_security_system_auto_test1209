@@ -1,0 +1,11 @@
+backend_url: https://safety.zcwuli.com
+admin_user: admin
+admin_pwd: admin123
+device_id: "245D9DF7"
+callPhoneOne: "15529379832"
+callPhoneTwo: "15529379832"
+callPhoneThree: "15529379832"
+set_volume: 4
+audio_path: "D://zdh_code_new/smart_security_system_auto_test/A7.mp3"
+adb_serial: "1bdc0066"
+ADB: "D:/zdhsoftware/platform-tools/adb.exe"
